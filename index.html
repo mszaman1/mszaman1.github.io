@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MD Saiem Zaman - Portfolio</title>
+<meta name="claude:search" content="A one-page personal portfolio website for a computer engineering technology student. It shows two hardware and embedded projects, a short profile, skills, work experience and certifications. Clean single-column layout with light and dark colours. Also called a personal site or project portfolio.">
+<style>
+:root{--bg:#fafaf7;--fg:#1c1f23;--mut:#5b6470;--card:#fff;--line:#e3e3dc;--acc:#0b5cab}
+@media(prefers-color-scheme:dark){:root{--bg:#14171a;--fg:#eceff2;--mut:#9aa4b0;--card:#1c2025;--line:#2b3138;--acc:#6db3f2}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+main{max-width:760px;margin:0 auto;padding:48px 20px 64px}
+h1{font-size:2rem;margin:0}h2{font-size:1.15rem;margin:40px 0 12px;border-bottom:1px solid var(--line);padding-bottom:6px}
+.sub{color:var(--mut);margin:4px 0 14px}a{color:var(--acc)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:14px 0}
+.card h3{margin:0 0 2px;font-size:1.05rem}.meta{color:var(--mut);font-size:.9rem;margin-bottom:8px}
+ul{margin:6px 0 0;padding-left:20px}li{margin:3px 0}
+.tags span{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:1px 10px;font-size:.82rem;margin:4px 6px 0 0;color:var(--mut)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<h1>MD Saiem Zaman</h1>
+<p class="sub">Computer Engineering Technology student, Seneca Polytechnic · Richmond Hill, Ontario</p>
+<p>Third-year student with hands-on projects in embedded systems and PCB design, plus front-line public service and compliance co-op experience. Careful, reliable and quick to learn new tools.</p>
+<p><a href="https://www.linkedin.com/in/md-saiem-zaman-1370102b7">LinkedIn profile</a></p>
+
+<h2>Projects</h2>
+<div class="card">
+<h3>IoT Currency Converter Kiosk</h3>
+<div class="meta">M5Stack CoreS3 · Nov to Dec 2026 · Seneca Polytechnic</div>
+<ul>
+<li>Touchscreen kiosk showing live exchange rates for 7 currencies over HTTPS, with an offline fallback.</li>
+<li>Touch keypad, flag-based currency picker, Wi-Fi setup and a network-synced clock.</li>
+<li>Written in MicroPython with LVGL on an ESP32-S3. Presented live in class. AI-assisted.</li>
+</ul>
+<div class="tags"><span>MicroPython</span><span>LVGL</span><span>ESP32-S3</span><span>IoT</span></div>
+</div>
+<div class="card">
+<h3>Coin-Op Reflex Duel</h3>
+<div class="meta">Custom PCB + LabJack U3-HV · Oct to Dec 2026 · HSI255 course project</div>
+<ul>
+<li>Two-player reflex game: schematic and single-sided PCB designed in Autodesk Fusion, ERC/DRC clean, fabricated by Seneca's PCB lab, then soldered and tested.</li>
+<li>C program with coin detection, 3 rounds, draw handling and winner detection.</li>
+<li>Bill of materials (about $15 CAD), pseudocode, block diagrams and a full report. AI-assisted as the course allowed.</li>
+</ul>
+<div class="tags"><span>PCB design</span><span>Autodesk Fusion</span><span>C</span><span>LabJack</span><span>Soldering</span></div>
+</div>
+
+<h2>Experience</h2>
+<div class="card">
+<h3>Facility Attendant II (Part-Time)</h3>
+<div class="meta">City of Richmond Hill · June 2024 to present</div>
+<ul><li>Front-line support in a busy public facility; health and safety standards and WHMIS.</li></ul>
+</div>
+<div class="card">
+<h3>Intern Associate Compliance Officer (Co-op)</h3>
+<div class="meta">Toronto · May to August 2026</div>
+<ul><li>Reviewed records against regulatory and internal policy requirements and escalated discrepancies with clear written summaries.</li></ul>
+</div>
+<div class="card">
+<h3>Quality Assurance Tester (Co-op, Remote)</h3>
+<div class="meta">Inspired Technologies, Inc. · May to August 2025</div>
+<ul><li>Verified system behaviour against specifications and wrote clear defect reports.</li></ul>
+</div>
+
+<h2>Education and certifications</h2>
+<div class="card">
+<h3>Computer Engineering Technology, Advanced Diploma (Optional Co-op)</h3>
+<div class="meta">Seneca Polytechnic · Expected graduation August 2027 · GPA 3.5</div>
+<ul><li>Standard First Aid with CPR-C and AED, Canadian Red Cross (2026 to 2029)</li><li>WHMIS</li></ul>
+</div>
+</main>
+</body>
+</html>
